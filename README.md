@@ -1,6 +1,4 @@
-# Muhammad Aun Anis (24P-3017)
-
-## How to Run
+# How to Run
 ---
 ### Prerequisites
 - Java Development Kit (JDK) 8 or later
@@ -34,3 +32,6 @@ Ali (24P-0001): average = 84.33, grade = B
 Sara (24P-0002): average = 91.67, grade = A
 Ahmed (24P-0003): average = 71.67, grade = C
 ```
+---
+<div align="center">Muhammad Aun Anis (24P-3017)<div>
+<div align="center">Software Construction and Development, Assignment 3<div>
