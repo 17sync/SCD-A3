@@ -1,5 +1,5 @@
 # How to Run
----
+
 ### Prerequisites
 - Java Development Kit (JDK) 8 or later
 - Verify your installation with:
